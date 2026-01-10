@@ -4,6 +4,8 @@ Production-grade AWS VPC architecture implementing secure public and private sub
 
 This repository demonstrates infrastructure design patterns commonly used in real-world AWS production environments, with a focus on security boundaries, availability, and operational correctness.
 
+<img width="983" height="776" alt="Screenshot 2026-01-02 at 9 57 26 PM" src="https://github.com/user-attachments/assets/4f6f9d03-ff4f-4c12-9011-482660a975f0" />
+
 ---
 
 ## Architecture Overview
